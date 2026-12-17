@@ -2,6 +2,7 @@
 
 from math import isfinite
 
+
 class Product:
     """A shop product with an ID, name, price, and stock quantity."""
 
